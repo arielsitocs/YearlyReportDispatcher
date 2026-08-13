@@ -1,0 +1,12 @@
+﻿{
+  "Name": "acme_system_1",
+  "Type": "App",
+  "Id": "mliTNwf6hkCfTs6fkPOLAA",
+  "Reference": "Rn_touV2VUeqf3o-w2RXCg/mliTNwf6hkCfTs6fkPOLAA",
+  "Created": "2026-08-12T18:07:01.8360511Z",
+  "Updated": "2026-08-12T18:07:01.8360511Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

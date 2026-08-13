@@ -1,0 +1,14 @@
+﻿{
+  "Name": "check_if_logged",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "SDdaj9_qX0eHeJoJqUXBmw",
+  "Reference": "Rn_touV2VUeqf3o-w2RXCg/SDdaj9_qX0eHeJoJqUXBmw",
+  "ParentRef": "Rn_touV2VUeqf3o-w2RXCg/M_Tn65ksd06KEbJ_BiYS5Q",
+  "Created": "2026-08-12T18:09:09.5272284Z",
+  "Updated": "2026-08-12T18:09:09.5272284Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

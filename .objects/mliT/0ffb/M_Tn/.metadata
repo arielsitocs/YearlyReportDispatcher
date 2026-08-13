@@ -1,0 +1,13 @@
+﻿{
+  "Name": "acme_system_1",
+  "Type": "Screen",
+  "Id": "M_Tn65ksd06KEbJ_BiYS5Q",
+  "Reference": "Rn_touV2VUeqf3o-w2RXCg/M_Tn65ksd06KEbJ_BiYS5Q",
+  "ParentRef": "Rn_touV2VUeqf3o-w2RXCg/0ffbEc1Nu0yIP0cFpz_uJg",
+  "Created": "2026-08-12T18:07:01.8622263Z",
+  "Updated": "2026-08-12T18:07:01.8622263Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
